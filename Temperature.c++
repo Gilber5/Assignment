@@ -3,7 +3,7 @@ using namespace std;
 
 
 int main(int argc, char** argv) {
-	int cel, fah;
+	double cel, fah;
 	
 	cout<<"Please enter your temperature in celcius "<<endl;
 	cin>>cel;
