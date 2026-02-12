@@ -7,7 +7,7 @@ int main(int argc, char** argv) {
 	
 	cout<<"Please enter your temperature in celcius "<<endl;
 	cin>>cel;
-		fah=(cel *2)+32;
+		fah=(cel *1.8)+32;
 	cout<<"Your temperature in fahrenheit is "<<fah<<" degrees fahrenheit "<<endl; 
 	
 	}
